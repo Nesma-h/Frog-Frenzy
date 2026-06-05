@@ -160,6 +160,12 @@
   <ItemGroup>
     <Media Include="..\..\..\..\Downloads\win.mp3" />
   </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\..\..\..\OneDrive\Pictures\Screenshots\DarkMode.png" />
+    <Image Include="..\..\..\..\OneDrive\Pictures\Screenshots\FreeView.png" />
+    <Image Include="..\..\..\..\OneDrive\Pictures\Screenshots\MainGame.png" />
+    <Image Include="..\..\..\..\OneDrive\Pictures\Screenshots\Squash.png" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
