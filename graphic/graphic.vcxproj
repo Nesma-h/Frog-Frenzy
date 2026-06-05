@@ -153,12 +153,8 @@
     <ClInclude Include="..\FrogFrenzy\Texture.h" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="..\FrogFrenzy\FrogFrenzy" />
     <None Include="..\FrogFrenzy\Makefile" />
     <None Include="..\FrogFrenzy\README.md" />
-  </ItemGroup>
-  <ItemGroup>
-    <Media Include="..\..\..\..\Downloads\win.mp3" />
   </ItemGroup>
   <ItemGroup>
     <Image Include="..\..\..\..\OneDrive\Pictures\Screenshots\DarkMode.png" />
